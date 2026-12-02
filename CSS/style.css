@@ -1,0 +1,157 @@
+/* =====================================================
+   SHARED STYLES (leader only - ask before changing)
+   Used by several sections, so they live in one place.
+   ===================================================== */
+* {
+	margin: 0;
+	padding: 0;
+}
+img {
+	max-width: 100%;
+}
+body {
+	font-size: 20px; 
+	font-family: 'Montserrat', sans-serif;
+}
+
+.internal-wrapper {
+	width: 980px;
+	padding: 0 10px;
+	margin: 0 auto;
+}
+
+.links-wrapper ul {
+	list-style: none;
+}
+.model {
+	font-size: .85em;
+}
+
+.links-wrapper {
+	padding: 15px 0;
+}
+.links-wrapper ul li {
+	display: inline-block;
+	padding-right: 20px;
+}
+.links-wrapper ul li a {
+	color: #06c;
+	text-decoration: none;
+}
+.links-wrapper ul li a:hover {
+	color: #000;
+}
+.links-wrapper ul li a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f105";
+  padding-left: 10px;
+}
+
+.title-wraper {
+	font-weight: 600;
+	font-size: 56px;	
+}
+.description-wrapper {
+	font-size: 26px;
+	padding: 10px 0;
+}
+.price-wrapper {
+	color: #86868b; 
+	font-size: 0.85em;
+}
+
+.fourth-heghlight-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+.left-side-wrapper {
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	width: 48.5%;
+	margin: 1% 0.5% 0% 1%; 
+	padding-top: 54px;
+}
+
+.right-side-wrapper {
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;	
+	width: 48.5%;
+	margin: 1% 1% 0% 0.5%; 
+	padding-top: 54px;
+}
+
+.description-wraper {
+	max-width: 430px;
+	margin: 0 auto;
+	padding: 10px; 
+}
+
+.fifth-heghlight-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+
+.logo-wrapper {
+	font-size: 40px;
+	font-weight: bold;
+}
+
+.sixth-heghlight-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+
+/* ===== HEADER | branch: header ===== */
+
+
+
+/* ===== SECTION 1: 16-inch MacBook Pro banner | branch: banner-macbook-pro-16 ===== */
+
+
+
+/* ===== SECTION 2: iPhone 11 Pro banner | branch: banner-iphone-11-pro ===== */
+
+
+
+/* ===== SECTION 3: iPhone 11 banner | branch: banner-iphone-11 ===== */
+
+
+
+/* ===== SECTION 4 LEFT: Watch Series 5 | branch: watch-series-5 ===== */
+
+
+
+/* ===== SECTION 4 RIGHT: Apple Card | branch: apple-card ===== */
+
+
+
+/* ===== SECTION 5 LEFT: Apple TV+ | branch: tv-plus ===== */
+
+
+
+/* ===== SECTION 5 RIGHT: AirPods Pro | branch: airpods-pro ===== */
+
+
+
+/* ===== SECTION 6 LEFT: MacBook Pro | branch: macbook-pro ===== */
+
+
+
+/* ===== SECTION 6 RIGHT: The new iPad | branch: new-ipad ===== */
+
+
+
+/* ===== FOOTER | branch: footer ===== */
