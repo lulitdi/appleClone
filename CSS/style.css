@@ -161,7 +161,19 @@ body {
 }
 
 /* ===== SECTION 1: 16-inch MacBook Pro banner | branch: banner-macbook-pro-16 ===== */
+.main-highlight-wrapper {
+  background: #fafafa;
+  text-align: center;
+  padding: 25px 0;
+}
 
+.product-title {
+  font-weight: 700;
+  font-size: 56px;
+}
+.brief-description {
+  font-size: 2em;
+}
 /* ===== SECTION 2: iPhone 11 Pro banner | branch: banner-iphone-11-pro ===== */
 
 /* ===== SECTION 3: iPhone 11 banner | branch: banner-iphone-11 ===== */
