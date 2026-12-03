@@ -135,7 +135,9 @@ body {
 
 
 /* ===== SECTION 4 RIGHT: Apple Card | branch: apple-card ===== */
-
+.fourth-heghlight-wrapper .right-side-wrapper {
+	background-image:  url("../images/home/apple-card.jpg"); 
+}
 
 
 /* ===== SECTION 5 LEFT: Apple TV+ | branch: tv-plus ===== */
