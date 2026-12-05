@@ -116,17 +116,106 @@ body {
 
 /* ===== HEADER | branch: header ===== */
 
-/* ===== SECTION 1: 16-inch MacBook Pro banner | branch: banner-macbook-pro-16 ===== */
+.header-wrapper {
+  background: black;
+  color: #fff;
+  font-weight: 200;
+  font-size: 0.75em;
+}
+.header-wrapper ul {
+  display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+}
 
+.header-wrapper .header-links-wrapper ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+.header-wrapper ul {
+  list-style: none;
+}
+.header-wrapper .header-links-wrapper ul li {
+  display: inline-block;
+  padding: 14px 0 8px;
+  height: 25px;
+  opacity: 0.8;
+}
+.header-wrapper .header-links-wrapper ul li:hover {
+  opacity: 1;
+}
+.logo-link,
+.search-link,
+.cart-link {
+  width: 18px;
+  display: block;
+}
+.header-wrapper .header-links-wrapper ul li.logo-link {
+  padding: 12px 0 10px;
+}
+.header-wrapper .header-links-wrapper ul li.search-link {
+  padding: 14px 0 8px;
+}
+.header-wrapper .header-links-wrapper ul li.cart-link {
+  padding: 12px 0 10px;
+}
+
+/* ===== SECTION 1: 16-inch MacBook Pro banner | branch: banner-macbook-pro-16 ===== */
+.main-highlight-wrapper {
+  background: #fafafa;
+  text-align: center;
+  padding: 25px 0;
+}
+
+.product-title {
+  font-weight: 700;
+  font-size: 56px;
+}
+.brief-description {
+  font-size: 2em;
+}
 /* ===== SECTION 2: iPhone 11 Pro banner | branch: banner-iphone-11-pro ===== */
+
+.second-hightlight-wrapper {
+	background-image: url("../images/home/iphone11-pro-bg.jpg");
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+  background-size: cover;
+	text-align: center;
+	padding: 65px 20px;
+	color: #fff;
+}
+
 
 /* ===== SECTION 3: iPhone 11 banner | branch: banner-iphone-11 ===== */
 
+.third-highlight-wrapper {
+	background-image: url("../images/home/iphone11-bg.jpg");
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	padding: 65px 20px;
+}
+
+
 /* ===== SECTION 4 LEFT: Watch Series 5 | branch: watch-series-5 ===== */
+.fourth-heghlight-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/watch-series-5.jpg"); 
+}
 
 /* ===== SECTION 4 RIGHT: Apple Card | branch: apple-card ===== */
+.fourth-heghlight-wrapper .right-side-wrapper {
+	background-image:  url("../images/home/apple-card.jpg"); 
+}
+
 
 /* ===== SECTION 5 LEFT: Apple TV+ | branch: tv-plus ===== */
+.fifth-heghlight-wrapper .left-side-wrapper {
+  background-image: url("../images/home/apple-tv-background.jpg");
+}
 
 /* ===== SECTION 5 RIGHT: AirPods Pro | branch: airpods-pro ===== */
 
@@ -145,5 +234,40 @@ body {
 }
 
 /* ===== SECTION 6 RIGHT: The new iPad | branch: new-ipad ===== */
+
+.tvshow-logo-wraper {
+  padding: 180px 0 200px;
+}
+.watch-more-wrapper a {
+  text-decoration: none;
+  font-size: 0.85em;
+}
+.watch-more-wrapper a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f144";
+  padding-left: 15px;
+}
+.fifth-heghlight-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/apple-tv-background.jpg"); 
+}
+
+
+/* ===== SECTION 5 RIGHT: AirPods Pro | branch: airpods-pro ===== */
+.fifth-heghlight-wrapper .right-side-wrapper {
+  background-image: url("../images/home/air-pods.jpg");
+  color: #fff;
+  background-size: initial;
+  background-color: #000;
+  background-position: bottom;
+}
+
+/* ===== SECTION 6 LEFT: MacBook Pro | branch: macbook-pro ===== */
+
+/* ===== SECTION 6 RIGHT: The new iPad | branch: new-ipad ===== */
+
+.sixth-heghlight-wrapper .right-side-wrapper {
+  background-image: url("../images/home/new-ipad.jpg");
+}
 
 /* ===== FOOTER | branch: footer ===== */
