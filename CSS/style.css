@@ -179,6 +179,9 @@ body {
 /* ===== SECTION 3: iPhone 11 banner | branch: banner-iphone-11 ===== */
 
 /* ===== SECTION 4 LEFT: Watch Series 5 | branch: watch-series-5 ===== */
+.fourth-heghlight-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/watch-series-5.jpg"); 
+}
 
 /* ===== SECTION 4 RIGHT: Apple Card | branch: apple-card ===== */
 
