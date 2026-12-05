@@ -209,4 +209,8 @@ body {
 
 /* ===== SECTION 6 RIGHT: The new iPad | branch: new-ipad ===== */
 
+.sixth-heghlight-wrapper .right-side-wrapper {
+  background-image: url("../images/home/new-ipad.jpg");
+}
+
 /* ===== FOOTER | branch: footer ===== */
