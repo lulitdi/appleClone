@@ -190,6 +190,17 @@ body {
 
 /* ===== SECTION 3: iPhone 11 banner | branch: banner-iphone-11 ===== */
 
+.third-highlight-wrapper {
+	background-image: url("../images/home/iphone11-bg.jpg");
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	padding: 65px 20px;
+}
+
+
 /* ===== SECTION 4 LEFT: Watch Series 5 | branch: watch-series-5 ===== */
 .fourth-heghlight-wrapper .left-side-wrapper {
 	background-image:  url("../images/home/watch-series-5.jpg"); 
